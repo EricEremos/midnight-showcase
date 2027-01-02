@@ -4,7 +4,9 @@
 
 **[Watch or download the film](https://raw.githubusercontent.com/EricEremos/EricEremos/main/work/midnight/Midnight-2027-4K.mp4)** · 22 seconds · 4K · stereo · 55.6 MB
 
-I made a 22-second film to welcome 2027. For the first ten seconds, all you see is a white countdown on black. At zero, the sky opens up over the water. I placed each burst in the stereo mix to match where it appears on screen.
+For the first ten seconds of 2027’s countdown, I kept the screen black except for the numbers in white. At zero, the sky opens up over the water.
+
+I wanted you to be able to place each firework with your eyes closed. I moved each burst across the stereo field to match its position on screen.
 
 ---
 
